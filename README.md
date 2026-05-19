@@ -16,7 +16,8 @@ Développement et déploiement d’un modèle d’**Apprentissage Supervisé (Ma
 * **Trafic Malveillant (Attaque) :** Intrusions, scans de ports, dénis de service (DoS), etc.
 
 **Architecture Globale de la Solution** <img width="968" height="655" alt="image" src="https://github.com/user-attachments/assets/20616af4-b3b4-4083-b5f1-17949a3c7cd7" />
-**Architecture detaillée de la Solution** <img width="560" height="786" alt="image" src="https://github.com/user-attachments/assets/50c6ef33-36d4-4911-87a2-0e1ba0a851ee" />
+**Architecture detaillée de la Solution** 
+<img width="560" height="786" alt="image" src="https://github.com/user-attachments/assets/50c6ef33-36d4-4911-87a2-0e1ba0a851ee" />
 
 
 ---
